@@ -27,12 +27,6 @@ Keep names consistent with other drivers
 Look for existing drivers doing a similar thing to what your does, and try to keep the same names for the methods. For instance, if you are writing a driver for a display, keep the API similar to the SSD1306 library in Micropython's repository. If you can't find a similar library, spend some time thinking about the names -- you are setting a standard here. Possibly discuss the API on the forum.
 
 
-Always pass bytearray to the methods that write bytes
-=====================================================
-
-On some ports methods such as ``I2C.writeto`` or ``I2C.writeto_mem`` only accept ``bytearray`` parameters, not strings or lists of integers, like on other ports. Try to always use ``bytearray`` for best compatibility (and efficiency).
-
-
 Allow re-initialization of objects without their re-creation
 ============================================================
 

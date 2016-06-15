@@ -1,7 +1,7 @@
 Cortex M4F
 * HydraBus 1.0 http://hydrabus.com/hydrabus-1-0-specifications
 * Hardware doc, schematic/board are available on github: https://github.com/bvernoux/hydrabus/tree/master/hardware, Hardware licence CC BY NC (for commercial licence contact info@hydrabus.com).
-* HydraBus/HydraNFC... products are Available in Seeed Studio Online Shop: http://www.seeedstudio.com/depot/HydraBus-m-132.html
+* HydraBus/HydraNFC... products are Available in HydraBus Online Shop: http://hydrabus.com/buy-online/
 
 ###Features###
 * Standard Dangerous Prototypes PCB size DP6037_v1 (see http://dangerousprototypes.com/docs/Sick_of_Beige_basic_case_v1) (very small 60mm x 37mm size).

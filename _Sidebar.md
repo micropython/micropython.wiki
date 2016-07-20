@@ -6,22 +6,21 @@
 - **[[Tips and Tricks]]**
 - **[[FAQ]]**
 
+# General info
+- **[Official Site](http://micropython.org/)**
+- **[Forum](http://forum.micropython.org/)**
+- **[[Differences to CPython|Differences]]**
+- **[[Performance|Performance]]**
 
-## Python Boards and MCUs
+# Python Boards and MCUs
 - **[pyboard documentation](http://docs.micropython.org/en/latest/)**
 - **[The pyb module](http://docs.micropython.org/en/latest/library/pyb.html)**
 - **[[Boards Summary|Boards Summary]]**
 - **[[Hardware Details|Hardware Details]]**
 - **[[New hardware API|Hardware API]]**
 
-## Micropython on Linux/Mac/Windows
+# Micropython on Linux/Mac/Windows
 - **[[Installation|Getting Started]]**
-
-# General info
-- **[Official Site](http://micropython.org/)**
-- **[Forum](http://forum.micropython.org/)**
-- **[[Differences to CPython|Differences]]**
-- **[[Performance|Performance]]**
 
 # Development
 - **[Code Conventions](https://github.com/micropython/micropython/blob/master/CODECONVENTIONS.md)**

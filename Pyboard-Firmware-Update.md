@@ -88,3 +88,12 @@ Dependencies
 ### On Windows
 
 See this PDF document: [Micro-Python-Windows-setup.pdf](http://micropython.org/resources/Micro-Python-Windows-setup.pdf)
+
+### Firmware version
+
+Once you have flashed the new firmware you may want to check it correspond to the version expected. At the REPL prompt, type
+
+```
+>>> import os
+>>> os.uname()
+```

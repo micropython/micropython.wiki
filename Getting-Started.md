@@ -68,7 +68,7 @@ This will generate the 'py' executable, which may be executed by:
 
 The required packages can be installed with:
 
-> sudo yum install git gcc readline-devel
+> sudo yum install git gcc readline-devel libffi-devel
 
 Clone the git repository to your local machine:
 
@@ -79,6 +79,8 @@ Change directory to the Unix build directory:
 > cd ./micropython/unix
 
 And then make the executable
+
+> make axtls
 
 > make
 

@@ -31,3 +31,13 @@ Allow re-initialization of objects without their re-creation
 ============================================================
 
 Have an ``init`` method that takes the same parameters as the constructor, but changes the existing object instead of creating a new one. Object creation is relatively costly in Micropython and it's good to have a way of avoiding it.
+
+Avoid Error Return Values
+=========================
+
+Instead of returning None, -1 or NaN when something goes wrong, simply raise an exception. This makes it much easier to debug programs, and results in a cleaner code (not having to add those ifs every time you use a value).
+
+Provide Raw Sensor Readings
+===========================
+
+If you do some computations to convert sensor readings into the right units and generally make it friendlier for the user, remember to leave an option of getting the raw values that you got from the sensor (for instance, by passing ``raw=True``). This will make debugging much easier, and will let the user to use those values in ways that you didn't anticipate.

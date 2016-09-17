@@ -27,5 +27,6 @@
 - **[[Contributor Guidelines|ContributorGuidelines]]**
 - **[[Development Workflow|DevelWorkflow]]**
 - **[[micropython Internals|Internals]]**
+- **[Code Stats](http://micropython.org/resources/code-dashboard/)**
 - **[[ARM Toolchain|Getting Started STM]]**
 - **[[Other Architectures|CrossBranch]]**

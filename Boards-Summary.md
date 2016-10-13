@@ -14,7 +14,7 @@ In addition to the pyboard the following have been identified as possibly suitab
 * [[STM Discovery STM32F746G|Board-STM32F745-Discovery]] *(~$50 USD)* - **started**
 * [[FreeSOC|Board---FreeSOC]] *(~$75-99 2013 USD)* 
 * [[Arduino Due|Board-Arduino-Due]] *(~$56 2013 USD)* 
-* [[Teensy 3.1|Board-Teensy3.1]] *(~$20 2013 USD)* - **started**
+* [[Teensy 3.1/3.5/3.6|Board-Teensy3.1]] *(~$20 2013 USD)* - **started**
 * [[Digi-X|Board-Digi-X]] *(~$60 2013 USD)* 
 * [[Olimex STM32-E407|Board-Olimex-STM32-E407]] *(~€40 2014 EUR)* - **done**
 * [[Olimex STM32-H407|Board-Olimex-STM32-H407]] *(~€30 2013 EUR)* 

@@ -57,9 +57,9 @@ You can flash using [teensy_loader_cli](https://github.com/PaulStoffregen/teensy
 make BOARD=TEENSY_3.6 deploy
 ```
 ###Running Scripts
-Currently, scripts must be compiled into the firmware image. Place your .py files into the teensy/memzip_files directory and they'll be built into your firmware image.
+Currently, scripts must be compiled into the firmware image. Place your .py files into the teensy/scripts directory and they'll be built into your firmware image.
 
-The sample memzip_files includes a boot.py and main.py. The default main.py flashes the LED twice.
+The sample scripts directory includes a boot.py and main.py. The default main.py flashes the LED twice.
 
 If you want to update a script, you'll need to rebuild and reflash the firmware.
 
@@ -78,3 +78,4 @@ If you want to update a script, you'll need to rebuild and reflash the firmware.
 - machine.Pin
 - machine.Timer
 - machine.UART
+- machine.SD

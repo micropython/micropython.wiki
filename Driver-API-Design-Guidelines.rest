@@ -35,7 +35,7 @@ Have an ``init`` method that takes the same parameters as the constructor, but c
 Avoid Error Return Values
 =========================
 
-Instead of returning None, -1 or NaN when something goes wrong, simply raise an exception. This makes it much easier to debug programs, and results in a cleaner code (not having to add those ifs every time you use a value).
+Instead of returning None, -1 or NaN when something goes wrong, simply raise an exception. This makes it much easier to debug programs, and results in a cleaner code (not having to add those ifs every time you use a value). But keep in mind that handling exception is relatively expensive operation, so for low-level operations which used a lot by other code, e.g. tight loops, it may be better to return error code instead.
 
 Provide Raw Sensor Readings
 ===========================

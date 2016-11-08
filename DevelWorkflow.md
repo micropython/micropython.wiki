@@ -26,5 +26,5 @@ git stash --help
 ~~~~
 Also google it up - there're tons of tutorials, this one tries to be focused and distilled.
 
-* [“Merge pull request” Considered Harmful](https://blog.spreedly.com/2014/06/24/merge-pull-request-considered-harmful/])
+* [“Merge pull request” Considered Harmful](https://blog.spreedly.com/2014/06/24/merge-pull-request-considered-harmful/)
 

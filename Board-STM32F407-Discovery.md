@@ -166,3 +166,13 @@ Found DFU: [0483:df11] devnum=0, cfg=1, intf=0, alt=3, name="UNDEFINED"
 Found Runtime: [0a5c:21e6] devnum=0, cfg=1, intf=3, alt=0, name="UNDEFINED"
 ```
 In this case, the device with the ID ```0a5c:21e6``` was some type of Broadcom device. In this case you can add ```--device 0483:df11``` to the dfu-util command line to tell it which device to use.
+
+
+###Programming from Windows(via DFU)###
+
+1. download and install DFU programming software:  DfuSe_Demo (currently v3.0.5) from http://www.st.com/en/development-tools/stsw-stm32080.html
+2. enter DFU mode (described earlier)
+3. get the latest microPython software (.dfu)
+4. click "Choose..." to pick (item 3.), then click "Upgrade". (it's not called "download", but "upgrade")
+
+Done.

@@ -18,7 +18,9 @@ You might face this issue if the `micropython/esp8266/modules/` directory contai
 
 #### How to fix
 
-  * Reduce the number of files in `modules`, if feasible.
+  * Reduce the number of files in `modules`
+    * Move some files from `modules` to `micropython/esp8266/scripts`
+    * Remove unused files (keep them as backup in another directory)
   * Reduce built-in modules, if you are not using them. 
     * Example: in `micropython/esp8266/Makefile`, change `MICROPY_PY_BTREE = 0`
 

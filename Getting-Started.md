@@ -118,6 +118,9 @@ At that point, you will have a functioning micropython executable, which may be 
 
 ### Gentoo Linux
 
+emerge dfu-util
+app-mobilephone/dfu-util-0.9::gentoo
+
 ### Mac OSX
 
 Dependencies are listed on [MicroPython on Mac OSX]( https://github.com/micropython/micropython/wiki/Micro-Python-on-Mac-OSX)

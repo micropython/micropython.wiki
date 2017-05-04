@@ -1,5 +1,6 @@
 * [MicroPython on the BBC micro:bit](http://ntoll.org/article/story-micropython-on-microbit)
 * [Trezor Bitcoin Wallet](https://github.com/trezor/trezor-core)
+* [ST Microelectronics SPWF04 module](http://blog.st.com/spwf04-low-power-wi-fi-micropython-applications/)
 
 ## Kickstarter/Crowdfunding
 

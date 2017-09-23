@@ -4,8 +4,8 @@
 
 ## Kickstarter/Crowdfunding
 
-* https://www.kickstarter.com/projects/765344573/limifrog-ultra-compact-prototyping-for-iot-and-muc/description
-
+* [The WiPy](https://www.kickstarter.com/projects/wipy/the-wipy-the-internet-of-things-taken-to-the-next)
+* [Limifrog](https://www.kickstarter.com/projects/765344573/limifrog-ultra-compact-prototyping-for-iot-and-muc/description)
 
 ## Articles In The Media
 

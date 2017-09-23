@@ -27,4 +27,3 @@ You can also testdrive a Pyboard over Internet: http://micropython.org/live/ !
 ### Related Projects
 
 * [micropython-lib](https://github.com/micropython/micropython-lib) - project to develop/port Python standard library for MicroPython
-* [The WiPy](https://www.kickstarter.com/projects/wipy/the-wipy-the-internet-of-things-taken-to-the-next) -- micropython implementation with full wifi support

@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 
 **What are the differences between MicroPython and standard Python (CPython)?**
 

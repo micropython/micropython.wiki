@@ -1,5 +1,3 @@
-# FAQ
-
 **What are the differences between MicroPython and standard Python (CPython)?**
 
 > Please see the [[Differences]] wiki page

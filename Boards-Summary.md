@@ -28,6 +28,7 @@ In addition to the pyboard the following have been identified as possibly suitab
 * [[STM Discovery STM32F429|Board-STM32F429]] - STM32F429ZI - *(~$24 2013 USD)* 
 * [[STM Discovery STM32F746G|Board-STM32F746-Discovery]] - STM32F746NG *(~$50 USD)* - **started**
 * [[VCC-GND STM32F407VET6 Mini|Board-VCC-GND-STM32F407VET6-Mini]] - STM32F407VE - **done**
+* [[NUCLEO F401RE|Board-NUCLEO-F401RE]] - STM32F401RE - **done**
 
 \* the same MCU as on the pyboard V1.0 and V1.1
 

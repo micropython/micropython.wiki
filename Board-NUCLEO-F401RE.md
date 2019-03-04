@@ -1,6 +1,7 @@
 NUCLEO-F401RE
 * [Home](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/LN1847/PF260000?icmp=nucleo-ipf_pron_pr-nucleo_feb2014&sc=nucleoF401RE-pr)
 * [Datasheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/data_brief/DM00105918.pdf)
+* [User Manual](http://www.st.com/resource/en/user_manual/dm00105823.pdf)
 
 ###Features###
 * STM32F401RE ARM 32 bit CORTEX M4™ 84MHz (64pin)
@@ -13,26 +14,21 @@ NUCLEO-F401RE
 * Reset switch
 * Arduino pin headers
 * Additional Morpho headers
-* mbed enabled (to program it just copy the file "firmware.bin" inside)
+* mbed enabled
 
 ###Status###
-* Initial support
-  * [nuraci](https://github.com/nuraci/micropython)
-  * [cnoviello](https://github.com/cnoviello/micropython)
+* Supported
 
-(Please note: These forks are out of date. The last commits were Dec 3, 2014, and Aug 11, 2015 respectively)
-* test in progress
+### How to build ###
+`cd ports/stm32`
+`make BOARD=NUCLEO_F401RE`
 
-### How build for ###
-* To build use one of the following methods:
-  1. For cnoviello's port
-    1. cd stmhal
-    1. ```make BOARD=STM32NUCF401```
-    1. ```export BOARD=STM32NUCF401``` in your environment and then just use make.
-    1. ```make```
-    1. ```arm-none-eabi-objcopy -O binary build-STM32F4NUCLEO/firmware.elf build-STM32F4NUCLEO/firmware.bin```
-    1. Copy generated firmware.bin to the Nucleo mbed mount
-  2. For nuraci's port
-    1. ```cd nucleo```
-    2. ```make```
-    3. copy ```build-STM32NUCF401/firmware.bin``` to the Nucleo mbed mount
+### How to deploy ###
+`make BOARD=NUCLEO_F401RE deploy-stlink`
+NOTE: This command will also build micropython if not built before
+
+### Important notes on HW revisions of the board ###
+Some NUCLEO_F401RE boards come in different hardware revisions, which is located on a sticker at the backside of the board. The revision C-01 has a different configuration for the high speed external clock (HSE). This could be fixed by reconfiguring some solder bridges as mentioned in the user manual, section 6.7.1.
+To ensure an "out of the box" working experience, Micropython is configured to use the HSI oscillator as the PLL source on these board. However on later revisions (C-02, C-03 at time of writing) the PLL source can be switched to use the HSE by modifying the defines in `mpconfigboard.h` (see comments in file).
+
+The other issue is, that revision C-01 also has no 32kHz oscillator.

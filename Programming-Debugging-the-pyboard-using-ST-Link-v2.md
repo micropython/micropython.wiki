@@ -20,7 +20,7 @@ One such configuration that has been tested in using [CLion](https://www.jetbrai
 
 # Hardware Setup
 
-Connect the pyboard USB connector to a USB power adapter (not PC).
+Connect the pyboard USB connector to a USB power adapter (not your development host).
 
 Connect the ST-Link/v2 USB cable to your development host.
 

@@ -50,7 +50,7 @@ PIN20 (GND)       -> GND
 
 # Programming
 
-You can now program/debug using any software that support the ST-Link/v2. One such program is [OpenOCD](http://openocd.org/).
+You can now program/debug using any software that supports the ST-Link/v2. One such program is [OpenOCD](http://openocd.org/).
 
 ```bash
 $ openocd -f board/stm32f4discovery.cfg -c "program app.elf" -c reset -c shutdown

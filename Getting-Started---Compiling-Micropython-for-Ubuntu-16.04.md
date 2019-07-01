@@ -69,6 +69,7 @@ $ which arm-none-eabi-ar
 
 ```
 
+You should now be able to compile your micropython source code as normal for the STM boards.
 
 
 

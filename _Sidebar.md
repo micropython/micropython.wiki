@@ -19,7 +19,7 @@
 - **[[Boards Summary|Boards Summary]]**
 
 # Micropython on Linux/Mac/Windows
-- **[[Installation|Getting Started]]**
+- **[[Install and build|Getting Started]]**
 
 # Development
 - **[Code Conventions](https://github.com/micropython/micropython/blob/master/CODECONVENTIONS.md)**

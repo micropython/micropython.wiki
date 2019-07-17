@@ -29,3 +29,4 @@
 - **[Code Stats](http://micropython.org/resources/code-dashboard/)**
 - **[[ARM Toolchain|Getting Started STM]]**
 - **[[Other Architectures|CrossBranch]]**
+- **[[Making a Build|Building-Micropython-Binaries]]**

@@ -42,7 +42,7 @@ In addition to the pyboard the following have been identified as possibly suitab
 * [[OpenPilot Revolution|Board-OpenPilot-Revolution]] *(~$130 2013 USD)*
 * [[PIXY CMUcam5|Board-Pixy]] *(~$74 2013 USD)*
 * [[Polyhelo|Board-Polyhelo]] *(~$130 2013 USD)* 
-* [[Teensy 3.1 3.5 3.6|Board-Teensy-3.1-3.5-3.6]] *(~$20 2013 USD)* - **started**
+* [[Teensy 3.1 3.5 3.6|Board-Teensy-3.1-3.5-3.6]] *(~$20 2013 USD)* - **done**
 * [[Tiva TM4C123G Launchpad|Board-Tiva-TM4C123G-Launchpad]] *(~$13 2013 USD)*
 * [[UDOO|Board-UDOO]] *(~$100 2013 USD)*
 * [[Vortex86 ZERO|Board-Vortex86]] *(~$50 2013 USD)* 

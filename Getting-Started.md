@@ -165,6 +165,8 @@ Change directory to the Unix build directory:
 
 And then make the executable
 
+> make axtls
+
 > make
 
 At that point, you will have a functioning micropython executable, which may be launched with the command:

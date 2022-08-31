@@ -8,7 +8,8 @@
 
 # General info
 - **[Official Site](http://micropython.org/)**
-- **[Forum](http://forum.micropython.org/)**
+- **[Forum](https://github.com/micropython/micropython.wiki.git)**
+- **[Discord](https://discord.gg/RB8HZSAExQ)**
 - **[[Differences to CPython|Differences]]**
 - **[[Performance|Performance]]**
 

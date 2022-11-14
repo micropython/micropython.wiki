@@ -2,7 +2,7 @@
 
 # General info
 - **[Official Site](http://micropython.org/)**
-- **[Forum](https://github.com/micropython/micropython.wiki.git)**
+- **[Forum](https://github.com/orgs/micropython/discussions)**
 - **[Discord](https://discord.gg/RB8HZSAExQ)**
 - **[Code of Conduct](https://github.com/micropython/micropython/blob/master/CODEOFCONDUCT.md)**
 

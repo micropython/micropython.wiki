@@ -1,14 +1,14 @@
 ![micropython](https://avatars1.githubusercontent.com/u/6298560?s=140)
 
 # General info
-- **[Official Site](http://micropython.org/)**
+- **[Official Site](https://micropython.org/)**
 - **[Forum](https://github.com/orgs/micropython/discussions)**
 - **[Discord](https://discord.gg/RB8HZSAExQ)**
 - **[Code of Conduct](https://github.com/micropython/micropython/blob/master/CODEOFCONDUCT.md)**
 
 # Getting Started
 - **[[Learn Micropython|Learn Micropython]]**
-- **[Official Documentation](http://docs.micropython.org/)**
+- **[Official Documentation](https://docs.micropython.org/)**
 - **[[Tips and Tricks]]**
 - **[[FAQ]]**
 

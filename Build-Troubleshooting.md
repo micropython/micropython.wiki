@@ -1,4 +1,4 @@
-(This page is a work-in-progress! Much more to come.)
+(This page is a work-in-progress! Much more to come. If you run into build problems and figure out the solution please contribute to this page!)
 
 # Core MicroPython
 

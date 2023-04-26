@@ -7,7 +7,7 @@
 - **[Code of Conduct](https://github.com/micropython/micropython/blob/master/CODEOFCONDUCT.md)**
 
 # Getting Started
-- **[[Learn Micropython|Learn Micropython]]**
+- **[[Learn MicroPython|Learn Micropython]]**
 - **[Official Documentation](https://docs.micropython.org/)**
 - **[[Tips and Tricks]]**
 - **[[FAQ]]**

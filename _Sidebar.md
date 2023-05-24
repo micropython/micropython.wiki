@@ -24,7 +24,7 @@
 - **[Code Conventions](https://github.com/micropython/micropython/blob/master/CODECONVENTIONS.md)**
 - **[[Contributor Guidelines|ContributorGuidelines]]**
 - **[[Install and build|Getting Started]]**
-- **[[Development Workflow|DevelWorkflow]]**
+- **[[Git Development Workflow|Micropython-Git-Development-Workflow]]**
 - **[Code Coverage](https://micropython.org/resources/code-coverage/)**
 - **[Code Statistics](http://micropython.org/resources/code-dashboard/)**
 - **[[ARM Toolchain|Getting Started STM]]**

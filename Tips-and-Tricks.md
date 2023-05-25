@@ -7,4 +7,4 @@ This page is a compilation of some FAQ's that other users might find useful
 
 ## development tools
 - **[mpremote](https://docs.micropython.org/en/latest/reference/mpremote.html)**
-- [[vscode]]
+- [[VS-Code]]

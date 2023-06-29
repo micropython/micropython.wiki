@@ -126,8 +126,3 @@ make BOARD=... submodules
 
 to automatically initialise required submodules.
 
-# Port specific
-
-## ESP32
-
-Check that you are using a [supported IDF version](https://github.com/micropython/micropython/tree/master/ports/esp32#setting-up-esp-idf-and-the-build-environment). The build will not work with IDF v5.0.

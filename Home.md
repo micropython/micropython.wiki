@@ -75,7 +75,7 @@ issue as it makes it hard to provide a coherent response or for helpers to know
 if the issue is resolved. Your request will be seen, and if someone has an idea
 how to fix it they will respond.
 
-# Bug reports
+# 5. Bug reports
 
 Please raise issues against MicroPython only if you are convinced that you have
 found a bug in MicroPython. Examples of bugs are when the same code sample

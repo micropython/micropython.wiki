@@ -108,7 +108,7 @@
 | [importlib.metadata](https://docs.python.org/3/library/importlib.metadata.html#module-importlib.metadata) |  The implementation of the importlib metadata. | ? | 
 | [importlib.resources](https://docs.python.org/3/library/importlib.html#module-importlib.resources) |  Package resource reading, opening, and access | ? | 
 | [importlib.util](https://docs.python.org/3/library/importlib.html#module-importlib.util) |  Utility code for importers | ? | 
-| [inspect](https://docs.python.org/3/library/inspect.html#module-inspect) |  Extract information and source code from live objects. | ❌ | Placeholder in [micropython-lib](https://github.com/micropython/micropython-lib/tree/master/python-stdlib/inspect)
+| [inspect](https://docs.python.org/3/library/inspect.html#module-inspect) |  Extract information and source code from live objects. | 🟡 | Some of inspect is available at [micropython-lib](https://github.com/micropython/micropython-lib/tree/master/python-stdlib/inspect)
 | [io](https://docs.python.org/3/library/io.html#module-io) |  Core tools for working with streams. | ✅ | [built-in](https://docs.micropython.org/en/latest/library/io.html) and [micropython-lib](https://github.com/micropython/micropython-lib/tree/master/python-stdlib/io)
 | [ipaddress](https://docs.python.org/3/library/ipaddress.html#module-ipaddress) |  IPv4/IPv6 manipulation library. | ? | 
 | [itertools](https://docs.python.org/3/library/itertools.html#module-itertools) |  Functions creating iterators for efficient looping. | ✅ | [micropython-lib](https://github.com/micropython/micropython-lib/tree/master/python-stdlib/itertools)

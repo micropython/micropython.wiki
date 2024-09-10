@@ -8,7 +8,7 @@ The Pyboard does, however, lack an onboard, pre-wired ST-Link/v2 programmer that
 
 - [pyboard v1.1](https://store.micropython.org/product/PYBv1.1)
 - [ST-Link/v2](https://www.st.com/en/development-tools/st-link-v2.html) (the -ISOL version is not needed)
-  - ![st-link/v2](https://www.mouser.com/images/stmicroelectronics/images/board_st-linkv2.jpg)
+  - ![st-link/v2](https://www.st.com/bin/ecommerce/api/image.PF251168.en.feature-description-include-personalized-no-cpn-large.jpg)
 - 5 Male to Female Jumper Wires
 
 # Software Setup

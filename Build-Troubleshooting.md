@@ -138,3 +138,5 @@ make BOARD=... submodules
 
 to automatically initialise required submodules.
 
+When the error is not solved and your build target is `esp32` then proof via `idf.py --version` that you are working with a supported esp-idf version (see https://github.com/micropython/micropython/blob/master/ports/esp32/README.md#setting-up-esp-idf-and-the-build-environment)
+

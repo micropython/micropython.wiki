@@ -25,3 +25,14 @@ Summing up, MicroPython offers wide selection of performance options and optimiz
 ## How many platforms are supported by MicroPython?
 
 All standard OS's are supported (Mac, Windows, Linux), as well as [[many embedded platforms|Boards Summary]] (the list is far from being exhaustive). MicroPython is written in ANSI C (with optional optimizations for selected platforms) and can be easily ported to new OS/hardware.
+
+## What's the difference between `pyb` and `machine`?
+
+Short answer: Use `machine`...unless there's a specific feature you require in `pyb` not present in `machine`.
+
+The `pyb` module was developed first when there was only an STM32 port (for the PyBoard). As such, there were aspects of the API that were modeled after the STM32 HAL; it turns out that made it difficult to retain the same API when other ports were introduced.
+
+The `machine` module was designed to be general enough to support all ports and, for the most part, supersedes `pyb`. Code written for `machine` is intended to work with little or no change across all ports.
+
+`pyb` still exists a) for backwards compatibility and b) because there are some features that don't have equivalents in `machine` (mostly specific to STM32). There are also a couple of features for the STM32 port that haven't yet been migrated to machine (like PWM where it's still necessary to use `pyb`). 
+

@@ -31,7 +31,22 @@ After risks have been identified, then responses to these risks need to be ident
 
 # Security controls that can be applied to MicroPython 
 ## Frozen code
+
+
 > Category: Reduces (not eliminate) the likelihood of someone tampering with your code 
+
+MicroPython has a feature that allows Python code to be “frozen” into the firmware, as an alternative to loading code from the filesystem.
+
+This has the following benefits:
+
+ - the code is pre-compiled to bytecode, avoiding the need for the Python source to be compiled at load-time.
+- the bytecode can be executed directly from ROM (i.e. flash memory) rather than being copied into RAM. Similarly any constant objects (strings, tuples, etc) are loaded from ROM also. This can lead to significantly more memory being available for your application.
+ - on devices that do not have a filesystem, this is the only way to load Python code.
+
+See : [MicroPython Manifest files](https://docs.micropython.org/en/latest/reference/manifest.html)
+Note that while frozen code is compiled to bytecode or even native code, this does not mean that your code cannot be read. While it may be more difficult to read, that will not stop a motivated person from reading and reverse enginering your code.
+
+ 
 
 ## Disabling the WebREPL
 > Category: Eliminate any access via WebREPL

@@ -46,7 +46,8 @@ This has the following benefits:
 See : [MicroPython Manifest files](https://docs.micropython.org/en/latest/reference/manifest.html)
 Note that while frozen code is compiled to bytecode or even native code, this does not mean that your code cannot be read. While it may be more difficult to read, that will not stop a motivated person from reading and reverse enginering your code.
 
- 
+## Securing the REPL access with a password.
+See : https://github.com/shariltumin/password-protected-REPL-micropython 
 
 ## Disabling the WebREPL
 > Category: Eliminate any access via WebREPL

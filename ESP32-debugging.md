@@ -1,4 +1,4 @@
-# Debugging the ESP32 port
+# Debugging the ESP32 por
 
 An overview of how to debug and/or report issues in the MicroPython ESP32 port.
 

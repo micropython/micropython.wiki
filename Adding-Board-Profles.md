@@ -4,7 +4,12 @@ This guide explains how to add support for a new board to MicroPython. The proce
 
 ## Overview
 
-MicroPython is organized into **ports** (platform-specific implementations) that contain **boards** (specific hardware configurations). Each port supports multiple related CPU families:
+MicroPython is organized into: 
+- **ports** (platform-specific implementations) that contain 
+- **boards** (specific hardware configurations) than can have multiple
+- **variants** based on features like memory size or peripheral availability.
+
+Each port supports multiple related CPU families:
 
 - **stm32**: STM32 microcontrollers (F0, F4, F7, G0, G4, H5, H7, L0, L1, L4, WB, WL series)
 - **esp32**: ESP32 family chips
@@ -214,6 +219,70 @@ Advanced boards may require additional files:
 - **`bdev.c`** - Custom block device configuration
 - **Custom linker scripts** - For non-standard memory layouts
 - **`deploy.md`** - Board-specific deployment instructions
+
+## Board Variants
+
+Some ports support **board variants**: multiple build configurations that share the same board directory, pinout, and MCU, but differ in small hardware options (crystal frequency, external flash size, optional peripherals). Variants are a good fit for:
+
+- Same PCB and MCU with different BOM options (e.g., 8 MHz vs 25 MHz crystal)
+- Optional external flash sizes (2 MB/4 MB/8 MB)
+- Enabling/disabling specific peripherals or features for the same hardware
+
+**Use a new board instead of a variant if:**
+- The MCU changes
+- The pinout or pin mapping changes
+- The board layout is materially different and needs its own `pins.csv`
+
+### Where Variant Files Are Stored (by Port)
+
+**STM32 and SAMD**
+- Variant files are stored inside the board directory:
+    - Optional default: `mpconfigvariant.mk`
+    - Named variants: `mpconfigvariant_<VARIANT>.mk`
+- The variant file is included after `mpconfigboard.mk`, so it can override settings.
+- Build with:
+    ```bash
+    make -C ports/stm32 BOARD=YOUR_BOARD BOARD_VARIANT=<VARIANT>
+    # or
+    make -C ports/samd BOARD=YOUR_BOARD BOARD_VARIANT=<VARIANT>
+    ```
+
+**RP2 (Raspberry Pi Pico / RP2040)**
+- Variant files are CMake-based in the board directory:
+    - Optional default: `mpconfigvariant.cmake`
+    - Named variants: `mpconfigvariant_<VARIANT>.cmake`
+- Build with:
+    ```bash
+    make -C ports/rp2 BOARD=YOUR_BOARD BOARD_VARIANT=<VARIANT>
+    ```
+
+> Note: The **stand alone ports** (unix, windows, webassembly) have no board definitions, but do use `variants/` directories, but those are port-level variants, not board variants.
+
+### What Goes Into a Variant File
+
+Use a variant file to override build-time configuration that changes between hardware options, for example:
+
+- Crystal frequency (`XTAL_FREQ_MHZ`)
+- External flash size (`SPI_FLASH_SIZE_MB`)
+- Feature toggles (e.g., `MICROPY_PY_*`, or enabling specific drivers)
+- Alternate frozen manifests (`FROZEN_MANIFEST`) where supported
+
+Keep `pins.csv` the same across variants. If the pins differ, create a new board instead.
+
+### Update `board.json` with Variant Names
+
+If your board has variants, list them in `board.json` so they are discoverable:
+
+```json
+"variants": {
+        "V13": "v1.3 board with no SPI Flash",
+        "V31_XTAL_8M": "v3.1 board with 8MHz crystal"
+}
+```
+
+### Example (STM32)
+
+The STM32 board [ports/stm32/boards/WEACT_F411_BLACKPILL](ports/stm32/boards/WEACT_F411_BLACKPILL) provides multiple `mpconfigvariant_*.mk` files for crystal frequency and flash size. Builds select the variant using `BOARD_VARIANT`.
 
 ## Adding Support for New CPU Variants
 

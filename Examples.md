@@ -43,7 +43,7 @@ else:
 pyb.LED(4).off()                # indicate that we finished selecting the mode
 ```
 
-So, now when the switch was pressed, we can access the data, if not, the filesystem is left untouched by the computer and only used by the microcontroller. But until now, the board only switches its states, but doesn't do anything else. Using `pyb.main()`, we can tell the microcontroller which script to execute after 'boot.py'. If we chose HID-mode, we wan't to log data, so we call a script called 'datalogger.py'. If the cardreader-mode was selected, we call 'cardreader.py'.
+So, now when the switch was pressed, we can access the data, if not, the filesystem is left untouched by the computer and only used by the microcontroller. But until now, the board only switches its states, but doesn't do anything else. Using `pyb.main()`, we can tell the microcontroller which script to execute after 'boot.py'. If we chose HID-mode, we wan't to log data, so we call a script called 'dataloader.py'. If the cardreader-mode was selected, we call 'cardreader.py'.
 So we add these calls to the if-clauses:
 
 ```python
@@ -133,7 +133,7 @@ Now, as long as the switch wasn't pressed, the board doesn't have to do anything
 
 ```python
 # datalogger.py
-# Logs the data from the acceleromter to a file on the SD-card
+# Logs the data from the accelerometer to a file on the SD-card
 
 import pyb
 

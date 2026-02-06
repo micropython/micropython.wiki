@@ -1,5 +1,4 @@
-
-# Topics and index to other wiki pages
+# Index to other wiki pages
 
 ## Getting started and essentials
 
@@ -10,7 +9,7 @@
 - [Tips and Tricks](Tips-and-Tricks) — practical advice and shortcuts.
 - [Differences](Differences) — CPython vs MicroPython differences.
 
-## Development in MicroPython (MicroPython)
+## Development **in** MicroPython
 - [Developing on a Microcontroller](Developing-on-a-microcontroller) — workflow tips for on-device development.
 <!-- 
  - mpremote mount . run file.py + repl
@@ -37,8 +36,6 @@
 - [Bundling and Deploying Code](Bundling-and-deploying-application-code-and-files) — firmware bundling notes.MicroPython.
 - [Git Development Workflow](Micropython-Git-Development-Workflow) — rebase and workflow notes.
 - [Contributor Guidelines](ContributorGuidelines) — contributing and code of conduct.
-
-
 
 ## Development of MicroPython; Build, flash, and tooling
 - [Building MicroPython Binaries](Building-Micropython-Binaries) — output and layout.

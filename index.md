@@ -37,7 +37,7 @@
 - [Git Development Workflow](Micropython-Git-Development-Workflow) — rebase and workflow notes.
 - [Contributor Guidelines](ContributorGuidelines) — contributing and code of conduct.
 
-## Development of MicroPython; Build, flash, and tooling
+## Development of MicroPython
 - [Building MicroPython Binaries](Building-Micropython-Binaries) — output and layout.
 - [Build Troubleshooting](Build-Troubleshooting) — common build issues.
 <!-- 

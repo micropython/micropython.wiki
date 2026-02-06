@@ -5,6 +5,7 @@
 - **[Discussions](https://github.com/orgs/micropython/discussions)**
 - **[Discord](https://discord.gg/RB8HZSAExQ)**
 - **[Code of Conduct](https://github.com/micropython/micropython/blob/master/CODEOFCONDUCT.md)**
+- **[[Wiki Index|index]]**
 
 # Getting Started
 - **[[Learn MicroPython|Learn Micropython]]**

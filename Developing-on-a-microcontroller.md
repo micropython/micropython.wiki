@@ -42,7 +42,7 @@ Now we will change to your pyboard and create the folder we will be developing o
 - `mkdir dev` create the same folder (doesn't have to be named the same, but I would recommend it!)
 - `touch dev/__init__.py` put a file inside of it
 - `export GIT_DIR=~/dev/.git` set the `GIT_DIR` variable to where your actual version control folder is
-- `git status` -- should show that you have an unadded file, `__init__.py`!
+- `git status` -- should show that you have an un-added file, `__init__.py`!
 - everything should now work as a normal git repository
 
 Some notes:

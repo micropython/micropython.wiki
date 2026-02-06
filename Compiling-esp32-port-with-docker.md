@@ -53,7 +53,7 @@ else
 . /opt/esp/entrypoint.sh
 export HOME=/tmp
 
-# inform git that we're in a trusted environemnt (container)
+# inform git that we're in a trusted environment (container)
 git config --global --add safe.directory '*';
 
 if [ ! -e mpy-cross/build/mpy-cross ]; then 

@@ -38,7 +38,7 @@
 - [Contributor Guidelines](ContributorGuidelines) — contributing and code of conduct.
 
 ## Development of MicroPython
-- [Building MicroPython Binaries](Building-Micropython-Binaries) — output and layout.
+- [Building MicroPython Binaries](Building-Micropython-Binaries) — Building MicroPython for different boards.
 - [Build Troubleshooting](Build-Troubleshooting) — common build issues.
 <!-- 
 - TODO: tools/ci.sh builds 

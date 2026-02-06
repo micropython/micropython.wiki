@@ -35,7 +35,7 @@ The format of the build command is **make** then **[option]** then **[target]**.
 * PYBD_SF4
 * PYBD_SF6
 
-Hence you would comple for the [SF2](https://store.micropython.org/product/PYBD-SF2-W4F2) like:
+Hence you would compile for the [SF2](https://store.micropython.org/product/PYBD-SF2-W4F2) like:
 ```bash
    /> make BOARD=PYBD_SF2
 ```
@@ -55,8 +55,4 @@ e.g.
 ```
 
 ## Flashing Onto Micropython Hardware
-[Flashing onto is described here](https://github.com/micropython/micropython/wiki/Pyboard-Firmware-Update)
-
-
-
-
+[Flashing onto is described here](Pyboard-Firmware-Update)

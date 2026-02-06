@@ -10,12 +10,12 @@ In any case, precision and speed can vary greatly from platform to platform.
 As a quick test, you can determine whether your platform is using 32 or 64 bit
 floating by evaluating `1.0 + 1e-8 - 1.0`. Running MicroPython on a Raspberry
 Pico, for instance, you get this result
-```
+```py
 >>> 1.0 + 1e-8 - 1.0
 0.0
 ```
 On the other hand, on a version using 64-bit floating point numbers, you get this
-```
+```py
 >>> 1.0 + 1e-8 - 1.0
 9.99999993922529e-09
 ```

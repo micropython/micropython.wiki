@@ -52,8 +52,12 @@
 - [Getting Started (Ubuntu 16.04)](Getting-Started---Compiling-Micropython-for-Ubuntu-16.04.md) — legacy Linux build notes.
 - [MicroPython on macOS](MicroPython-on-Mac-OSX.md) — build instructions for macOS.
 - [Board Profile for RomFS](Board-profile-configuration-for-RomFS.md) — profile config notes.
-- [Pyboard Firmware Update](Pyboard-Firmware-Update.md) — flashing official firmware.
 - [LTO](LTO.md) — link-time optimization guidance.
+- [MicroPython Configuration Macros](macros_micropy.md) — `MICROPY_*` macro reference.
+- [MicroPython MP Macros](macros_mp.md) — `MP_*` macro reference.
+- [Mboot Configuration Macros](macros_mboot.md) — `MBOOT_*` macro reference.
+- [MIMXRT Configuration Macros](macros_mimxrt.md) — `MIMXRT_*` macro reference.
+- [Pyboard Firmware Update](Pyboard-Firmware-Update.md) — flashing official firmware.
 
 ## Debugging, reliability, and security
 

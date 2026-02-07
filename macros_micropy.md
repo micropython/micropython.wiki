@@ -2,9 +2,11 @@ This documentation is part of the MicroPython project, http://micropython.org/
 
 These `MICROPY_*` macros have been scanned from the source code in the MicroPython repository. The descriptions for each macro have been generated based on the surrounding code context using the OpenAI o3-mini model.
 
-<!--The MIT License (MIT)  
-Copyright (c) 2026 Jos Verlinde
+You are invited to correct any inaccuracy or misinterpretatie you find by editing this page directly.
 
+<!--
+The MIT License (MIT)  
+Copyright (c) 2026 Jos Verlinde et al.
 -->
 
 

@@ -75,13 +75,25 @@ Before sending a PR, please ensure that your code and commits meet the [code con
 
 The MicroPython project adheres to a strict linear git history, with no merge commits. All PRs must rebase cleanly. Please prefer to break up your work into small commits. It's always easier to squash them later than to split them.
 
-When you submit a pull request, please make sure that it's understood why you are proposing this change: what problem it addresses, how it improves MicroPython, and what the potential downsides are (e.g. code size). Detailed commit messages are an easy way to achieve this, and additionally the PR description and comments can be used to provide a more informal summary and justification.
+When you submit a pull request, it's important to explain why you are proposing this change: what problem it addresses, how it improves MicroPython, and what the potential downsides are (e.g. code size). Detailed commit messages are an easy way to achieve this, and additionally the PR description and comments can be used to provide a more informal summary and justification. Please use the template set up in GitHub to help you explain all of these important points.
+
+If you ignore the Pull Request template entirely then you may find your PR is closed without further discussion.
 
 All code must be your own work or suitably licensed. Please see the information about signing off your commits in the [code conventions](https://github.com/micropython/micropython/blob/master/CODECONVENTIONS.md#git-commit-conventions).
 
 ## Continuous Integration
 
-All PRs will trigger GitHub Actions to run the continuous integration (CI). This checks that all ports compile in a variety of configurations, and runs the full test suite against the Unix and Windows port, as well as emulated hardware. If you are unsure why a test is failing, please indicate that in the PR comments.
+All PRs will trigger GitHub Actions to run the continuous integration (CI). This checks that all ports compile in a variety of configurations, and runs the full test suite against the Unix and Windows port, as well as emulated hardware. If you are unsure why a test is failing, please ask in a comment on the PR.
+
+The GitHub Actions checks include code conventions and commit message format. These are important to get right first, the [code conventions](https://github.com/micropython/micropython/blob/master/CODECONVENTIONS.md#git-commit-conventions) can help you.
+
+## Review Process
+
+MicroPython values high code quality, small binary size, and runtime efficiency. For this reason, all PRs are reviewed closely before merging. This process takes a lot of our time and energy as maintainers, but it's important. If you submit a PR then you should expect the review process will require your time and attention as well. It's unlikely that you'll be able to open a PR and walk away without any further discussion.
+
+MicroPython is also a project that receives a lot of PRs, so it can take some time for us to start a review. In particular, if the automatic GitHub Actions checks are failing then it's unlikely any maintainer will comment at all until you have resolved this yourself.
+
+If you haven't seen any response at all for over a week then feel free to reach out to maintainer(s) in a comment and ask for a review or update. Similarly, feel free to ask if the GitHub Actions checks are failing and you're unsure how to fix this.
 
 ## Updating PRs
 

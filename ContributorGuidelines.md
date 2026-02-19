@@ -104,7 +104,7 @@ When updating a PR, either due to review feedback or to fix CI issues, you shoul
 You're welcome to use "Generative AI" coding tools when contributing to MicroPython, however:
 
 * You (the human contributor) should always be reading and validating new code before submitting it to us for review.
-* You (the human contributor) should be prepared to communicate with us personally during the [PR review process](#review-process). Copy-pasting to and from a chatbot is unacceptable, unless you're only using it translate to and from English. If you don't know something then tell us the prompt you would use for the question, instead of pasting the chatbot's answer - because chatbots are not always correct!
+* You (the human contributor) should be prepared to communicate with us personally during the [PR review process](#review-process). Copy-pasting to and from a chatbot is unacceptable, unless you're only using it for translation to and from English. If you don't know something then tell us the prompt you would use for the question, instead of pasting the chatbot's answer - because chatbots are not always correct!
 * "AI Agents" are not permitted to submit Pull Requests to MicroPython by themselves. Human maintainers will make time to review your code, and we expect a human contributor to make time as well.
 
 If you spam unchecked AI-generated slop into the PR process, or submit AI-generated code that you haven't evaluated yourself, then you may find your PR is closed without further discussion. Repeat offenders may be banned from the project.

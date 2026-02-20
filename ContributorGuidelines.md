@@ -77,7 +77,7 @@ The MicroPython project adheres to a strict linear git history, with no merge co
 
 When you submit a pull request, it's important to explain why you are proposing this change: what problem it addresses, how it improves MicroPython, and what the potential downsides are (e.g. code size). Detailed commit messages are an easy way to achieve this, and additionally the PR description and comments can be used to provide a more informal summary and justification. Please use the template set up in GitHub to help you explain all of these important points.
 
-If you ignore the Pull Request template entirely then you may find your PR is closed without further discussion.
+If you ignore the Pull Request template entirely then your PR may be closed.
 
 All code must be your own work or suitably licensed. Please see the information about signing off your commits in the [code conventions](https://github.com/micropython/micropython/blob/master/CODECONVENTIONS.md#git-commit-conventions).
 
@@ -89,9 +89,9 @@ The GitHub Actions checks include code conventions and commit message format. Th
 
 ## Review Process
 
-MicroPython values high code quality, small binary size, and runtime efficiency. For this reason, all PRs are reviewed closely before merging. This process takes a lot of our time and energy as maintainers, but it's important. If you submit a PR then you should expect the review process will require your time and attention as well. It's unlikely that you'll be able to open a PR and walk away without any further discussion.
+MicroPython values high code quality, small binary size, and runtime efficiency. For this reason, all PRs are reviewed closely before merging. This process takes a lot of our time and energy as maintainers, but it's important. If you submit a PR then you should expect the review process will require your time and attention as well. It's unlikely that you'll be able to open your first PR and walk away without any further discussion.
 
-MicroPython is also a project that receives a lot of PRs, so it can take some time for us to start a review. In particular, if the automatic GitHub Actions checks are failing then it's unlikely any maintainer will comment at all until you have resolved this yourself.
+MicroPython is also a project that receives a lot of PRs, so it can take some time for us to start a review.
 
 If you haven't seen any response at all for over a week then feel free to reach out to maintainer(s) in a comment and ask for a review or update. Similarly, feel free to ask if the GitHub Actions checks are failing and you're unsure how to fix this.
 
@@ -101,14 +101,16 @@ When updating a PR, either due to review feedback or to fix CI issues, you shoul
 
 # Generative AI Policy
 
-You're welcome to use "Generative AI" coding tools when contributing to MicroPython, however:
+You're welcome to use "generative AI" coding tools when contributing to MicroPython, however:
 
 * You (the human contributor) should always be reading and validating new code before submitting it to us for review.
-* You (the human contributor) should be prepared to communicate with us personally during the [PR review process](#review-process). Copy-pasting to and from a chatbot is unacceptable, unless you're only using it for translation to and from English. If you don't know something then tell us the prompt you would use for the question, instead of pasting the chatbot's answer - because chatbots are not always correct!
-* "AI Agents" are not permitted to submit Pull Requests to MicroPython by themselves. Human maintainers will make time to review your code, and we expect a human contributor to make time as well.
+* You (the human contributor) should be prepared to communicate with us personally during the [PR review process](#review-process). Copy-pasting to and from a chatbot is unacceptable, unless you're only using it for translation to and from English. If you don't know something then please tell us the prompt you would use for the question, instead of pasting the chatbot's answer - because chatbots are not always correct!
+* Please do not allow "AI Agents" to submit Pull Requests to MicroPython by themselves. Human maintainers will make time to review your code, and we expect a human contributor to make time as well.
 
-If you spam unchecked AI-generated slop into the PR process, or submit AI-generated code that you haven't evaluated yourself, then you may find your PR is closed without further discussion. Repeat offenders may be banned from the project.
+If you spam unchecked AI-generated slop into the PR process, or submit AI-generated code that you haven't evaluated yourself, then your PR may be closed. Contributors who repeatedly do this may be blocked from the project.
 
 We may make mistakes judging whether something is AI-generated or not. If you feel your PR was wrongly closed because a human authored it, please reopen with an explanation. Filling in the Pull Request template carefully is the first step to avoid this problem.
 
 This may seem unfair, but our time as maintainers is limited and we're also able to prompt LLMs to generate code. The hard work comes after this step!
+
+Suggest also reviewing the [CPython Generative AI development guide](https://devguide.python.org/getting-started/generative-ai/) for tips on effective use of generative AI as a contributor.

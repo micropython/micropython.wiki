@@ -501,10 +501,15 @@ Signed-off-by: Your Name <your.email@example.com>
 Add support for [Board Name] by [Vendor]. This board features [key specs] and is actively sold by [vendor].
 
 ### Testing
-- [x] Builds successfully
-- [x] Basic pin access works
-- [x] UART/I2C/SPI peripherals functional
-- [ ] Not tested on hardware (specify why)
+- [ ] Builds successfully
+- [ ] Basic pin access works
+- [ ] LED or NEOPIXEL control functional
+- [ ] UART peripherals functional and tested
+- [ ] I2C/SPI peripherals functional and tested
+- [ ] SPI peripherals functional and tested
+- [ ] Ran full test suite on hardware 
+
+If any test is not possible or applicable, please specify why.
 
 ### Trade-offs and Alternatives
 None - this is a simple board addition using existing MCU support.

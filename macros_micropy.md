@@ -2,11 +2,9 @@ This documentation is part of the MicroPython project, http://micropython.org/
 
 These `MICROPY_*` macros have been scanned from the source code in the MicroPython repository. The descriptions for each macro have been generated based on the surrounding code context using the OpenAI o3-mini model.
 
-You are invited to correct any inaccuracy or misinterpretatie you find by editing this page directly.
+<!--The MIT License (MIT)  
+Copyright (c) 2026 Jos Verlinde
 
-<!--
-The MIT License (MIT)  
-Copyright (c) 2026 Jos Verlinde et al.
 -->
 
 
@@ -1393,7 +1391,7 @@ This configuration set manages the support for non-local returns (NLR) across va
 | [`MICROPY_NLR_NUM_REGS_X64_WIN`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_NUM_REGS_X64_WIN&type=code) | Defines the number of NLR registers for x64 architecture on Windows. | (10) |
 | [`MICROPY_NLR_NUM_REGS_X86`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_NUM_REGS_X86&type=code) | Defines the number of registers used for non-local returns on x86 architecture. | (6) |
 | [`MICROPY_NLR_NUM_REGS_XTENSA`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_NUM_REGS_XTENSA&type=code) | Defines the number of registers used for non-local returns on Xtensa architecture. | (10) |
-| [`MICROPY_NLR_NUM_REGS_XTENSAWIN`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_NUM_REGS_XTENSAWIN&type=code) | Defines the number of NLR (Non-Local Return) registers for the Xtensa Windows architecture. | (17) |
+| [`MICROPY_NLR_NUM_REGS_XTENSAWIN`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_NUM_REGS_XTENSAWIN&type=code) | Defines the number of NLR (Non-Local Return) registers for Xtensa with windowed register architecture. | (17) |
 | [`MICROPY_NLR_OS_WINDOWS`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_OS_WINDOWS&type=code) | Indicates the use of Windows-specific handling for non-local returns. | 1 |
 | [`MICROPY_NLR_POWERPC`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_POWERPC&type=code) | Enables non-local return (NLR) support for PowerPC architecture. | (1) |
 | [`MICROPY_NLR_RV32I`](https://github.com/search?q=repo%3Amicropython%2Fmicropython%20MICROPY_NLR_RV32I&type=code) | Enables non-local return support for RISC-V 32-bit architecture. | (1) |

@@ -19,6 +19,19 @@ down the steps for doing so. Then copy all output leading up to the error until
 and including the 'Rebooting...' message and file a bug report
 [here](https://github.com/micropython/micropython/issues/new).
 
+### Quick Online analysis
+
+A simple way to decode the stack trace is to use the online [ESP Stack Trace Decoder](https://esphome.github.io/esp-stacktrace-decoder/) hosted by the ESPHome project.
+The online tool requires
+1. The `ESP32_xxxxxx-v1.xx.x.elf` file.
+  If you downloaded MicroPython from the official website, you can find the
+  corresponding ELF file available as a separate download link next to the
+  flashable binary link itself. You will need to unzip the downloaded file to extract the `.elf` file.
+2. The crash dump itself.
+
+It will output the list of functions and their locations, without uploading any of your data anywhere.
+This provide an initial assessment where the issue occurred.
+
 ## Debugging issues yourself
 
 ### Prerequisites

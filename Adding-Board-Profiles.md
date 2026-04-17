@@ -4,8 +4,8 @@ This guide explains how to add support for a new board to MicroPython. The proce
 
 ## Overview
 
-MicroPython is organized into: 
-- **ports** (platform-specific implementations) that contain 
+MicroPython is organized into:
+- **ports** (platform-specific implementations) that contain
 - **boards** (specific hardware configurations) than can have multiple
 - **variants** based on features like memory size or peripheral availability.
 
@@ -392,22 +392,110 @@ When STM32H5 was added to MicroPython, these changes were made:
 
 ## Pin Mapping Guidelines
 
-The `pins.csv` file maps logical pin names to physical MCU pins:
+The `pins.csv` file defines which pins are available to Python users via `machine.Pin()` and also generates C symbols used by `mpconfigboard.h`. Each line maps a board-facing name to a CPU pin:
 
 ```csv
-# Format: LOGICAL_NAME,MCU_PIN
-D0,PA3          # Digital pin 0 -> MCU pin PA3
-A0,PA0          # Analog pin 0 -> MCU pin PA0
-LED_GREEN,PA5   # Green LED -> MCU pin PA5
-SW,PC13         # User switch -> MCU pin PC13
-I2C1_SCL,PB8    # I2C1 clock -> MCU pin PB8
+BOARD_NAME,CPU_PIN
 ```
 
-**Best practices:**
-- Follow Arduino-style naming for maker boards (D0-D13, A0-A5)
-- Use descriptive names for specialized pins (LED_RED, UART_TX)
-- Include all accessible pins, even if not connected on the board
-- Group related pins together (all UART pins, all SPI pins, etc.)
+### Format
+
+Two columns: board name and CPU pin name. Either column can be prefixed with `-` to hide it from the corresponding Python namespace. Lines starting with `#` are comments, blank lines are ignored.
+
+| Entry | `Pin.board` | `Pin.cpu` | C symbol |
+|-------|-------------|-----------|----------|
+| `D0,PA3` | `Pin.board.D0` | `Pin.cpu.A3` | `pin_A3`, `pyb_pin_D0` |
+| `-USB_CLK,PA5` | hidden | `Pin.cpu.A5` | `pin_A5`, `pyb_pin_USB_CLK` |
+| `D0,-PA3` | `Pin.board.D0` | hidden | `pin_A3`, `pyb_pin_D0` |
+
+Any pin in `pins.csv` gets C symbols generated regardless of `-` prefix: `pyb_pin_NAME` from the board name column and `pin_XX` from the CPU column. The `-` only controls Python-side visibility in `Pin.board` and `Pin.cpu` dicts.
+
+### What to include
+
+Only include pins that serve a purpose:
+
+**User-accessible pins** (not hidden) - pins the user can physically access on the board's connectors. Use names matching the board silkscreen.
+
+- Arduino headers: `A0`-`A5`, `D0`-`D15`
+- Custom connectors: use the connector pin names (e.g. `X1`, `Y5` on pyboard)
+- Named hardware: `LED1`, `LED_GREEN`, `SW`, `SD_DETECT`
+
+**Internal peripheral pins** (hidden with `-`) - pins needed by C code that aren't user-accessible. `pin_XX` symbols only exist for pins listed in `pins.csv`; the alternate function CSV alone doesn't generate them, so if `mpconfigboard.h` or shared driver code references a pin it must have an entry here.
+
+Common cases:
+- USB ULPI data/clock lines (hardcoded in `usbd_conf.c`)
+- QSPI flash pins (referenced in `mpconfigboard.h`)
+- FMC/SDRAM address and data bus
+- Ethernet RMII signals
+- SD card bus signals
+
+### What NOT to include
+
+Don't enumerate raw CPU pins (`PA0,PA0`, `PA1,PA1`, etc). This clutters the Python namespace and obscures which pins are actually usable on the board.
+
+### Board names vs CPU pin names in mpconfigboard.h
+
+Two patterns for referencing pins:
+
+**Direct CPU pin names** (simpler, most Nucleo/EVK boards):
+```c
+#define MICROPY_HW_UART2_TX    (pin_A2)
+#define MICROPY_HW_ETH_MDC     (pin_C1)
+```
+Requires PC1 to appear in `pins.csv` (any name, can be hidden).
+
+**Board names via pyb_pin_** (more semantic, used by PYBD, Arduino boards):
+```c
+#define MICROPY_HW_ETH_MDC     (pyb_pin_ETH_MDC)
+#define MICROPY_HW_QSPIFLASH_CS (pyb_pin_QSPI_CS)
+```
+Requires a matching board name in `pins.csv`, e.g. `-ETH_MDC,PC1`.
+
+The board name approach centralises pin-to-function mapping in `pins.csv` which is useful on complex boards with many bus peripherals. For simpler boards, direct CPU names are fine.
+
+### Example: Discovery/EVK board with Arduino headers
+
+```csv
+# Arduino Header
+A0,PA4
+A1,PF10
+D0,PJ9
+D1,PJ8
+...
+D15,PD12
+LED1,PI12
+LED_GREEN,PI12
+SW,PC13
+SD_DETECT,PI8
+-UART1_TX,PA9
+-UART1_RX,PA10
+-USB_HS_CLK,PA5
+-USB_HS_D0,PA3
+...
+-QSPI_BK1_NCS,PG6
+-QSPI_CLK,PB2
+...
+-FMC_D0,PD14
+...
+```
+
+### Example: Pyboard-style board
+
+```csv
+X1,PA0
+X2,PA1
+...
+Y1,PC6
+Y2,PC7
+...
+LED_RED,PA13
+LED_GREEN,PA14
+SW,PB3
+-WL_SDIO_0,PC8
+-BT_TXD,PB6
+-QSPI1_CS,PE13
+...
+```
 
 ## Testing Your Board
 
@@ -494,26 +582,6 @@ Signed-off-by: Your Name <your.email@example.com>
 3. **Commit** with sign-off (`git commit -s`)
 4. **Test** thoroughly on hardware if available
 5. **Submit PR** to https://github.com/micropython/micropython
-
-**PR Template:**
-```markdown
-### Summary
-Add support for [Board Name] by [Vendor]. This board features [key specs] and is actively sold by [vendor].
-
-### Testing
-- [ ] Builds successfully
-- [ ] Basic pin access works
-- [ ] LED or NEOPIXEL control functional
-- [ ] UART peripherals functional and tested
-- [ ] I2C/SPI peripherals functional and tested
-- [ ] SPI peripherals functional and tested
-- [ ] Ran full test suite on hardware 
-
-If any test is not possible or applicable, please specify why.
-
-### Trade-offs and Alternatives
-None - this is a simple board addition using existing MCU support.
-```
 
 ## Common Issues and Solutions
 

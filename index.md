@@ -7,7 +7,7 @@
 - [FAQ](FAQ) — common questions and quick answers.
 - [Examples](Examples) — starter code snippets and demos.
 - [Tips and Tricks](Tips-and-Tricks) — practical advice and shortcuts.
-- [Differences](Differences) — CPython vs MicroPython differences.
+- [stdlib Coverage](Standard-Library-Coverage) — stdlib in MicroPython vs CPython.
 
 ## Development **in** MicroPython
 - [Developing on a Microcontroller](Developing-on-a-microcontroller) — workflow tips for on-device development.

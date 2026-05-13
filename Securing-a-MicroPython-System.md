@@ -93,7 +93,10 @@ ESP32 provides a number of security features. You can:
  * Disable JTAG debugging. Others can't use a JTAG debugger to probe the CPU.
  * Secure boot V2, signing the app so it can't be replaced with unauthorized app. In this context, the app means MicroPython, not your script, which are files on the file system
  * Encrypting app and data, this way of someone removes the flash chip to read its content out, the readout will be garbled.
+
 A separate document covers the details of these security measures.
+
+https://github.com/micropython/micropython/wiki/ESP32-port-security-features
 
 ## Minimise attack surface
   * Shut down peripherals and network as much as possible

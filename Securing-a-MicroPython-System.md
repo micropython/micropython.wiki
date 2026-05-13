@@ -78,13 +78,22 @@ The configuration for handling whether repl is connected to usb / uart is implem
 
 A quick scan of that file (from latest master) looks like #define MICROPY_HW_ENABLE_UART_REPL (0) should work on the current version to disconnect stdio / repl from the uart.
 
+The result: no printout from MicroPython even if your code is calling print(). No input either i.e. Ctrl-C won't interrupt your code.
+
 For more details : [Discussion](https://github.com/orgs/micropython/discussions/16353#discussioncomment-11452937) 
 
 ## Secure physical access
 Note: Securing pysical access with small devices likel MCUs is very hard. and an adigium in security is that "Physical access is the end of all security" 
 
 ## Port/vendor specific solutions
- * Encryption/Signing
+### ESP32:
+ESP32 provides a number of security features. You can:
+ * Disable UART app upload/download
+ * Disable console output. You will not be able to use Thonny or other tools to access the file system.
+ * Disable JTAG debugging. Others can't use a JTAG debugger to probe the CPU.
+ * Secure boot V2, signing the app so it can't be replaced with unauthorized app. In this context, the app means MicroPython, not your script, which are files on the file system
+ * Encrypting app and data, this way of someone removes the flash chip to read its content out, the readout will be garbled.
+A separate document covers the details of these security measures.
 
 ## Minimise attack surface
   * Shut down peripherals and network as much as possible

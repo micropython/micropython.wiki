@@ -4,9 +4,9 @@ The Viper code emitter uses special Viper native data types to get faster perfor
 Read the official documentation here: https://docs.micropython.org/en/latest/reference/speed_python.html
 
 # An example
+```py
 import array
 
-```py
 # Original Python function
 def add_to_array( a, n ):
     sum_array = 0
